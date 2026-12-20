@@ -3,7 +3,7 @@
 
 package:
   name: r-gameofthrones
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 44416e3c24fc33803f0e192595994b4c445bdd12a432165f5ec886778c15acbc
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
